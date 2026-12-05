@@ -12,6 +12,7 @@ button.onclick=()=>{
  if(kind==='hauptapp'||kind==='weintour'){document.getElementById('back')?.click();return}
  if(kind==='kasse'){document.querySelector('nav [data-view="sale"]')?.click();return}
  if(kind==='mostrechner'){
+   if(window.kellerHome){window.kellerHome();return;}
   const panel=document.getElementById('settingsPanel');
   if(panel&&!panel.hidden){if(!confirm('Zur Berechnung zurückkehren? Nicht gespeicherte Einstellungen werden verworfen.'))return;document.getElementById('closeSettings')?.click()}
  }
