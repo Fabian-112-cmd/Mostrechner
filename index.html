@@ -186,7 +186,7 @@
   </style>
 <script src="app-installation.js?v=1" data-app-name="Kellerrechner" defer></script>
 <script src="app-home.js?v=keller1" data-app-home="mostrechner" defer></script>
-<link rel="stylesheet" href="weingut-design.css?v=1"><link rel="stylesheet" href="keller.css?v=1"></head>
+<link rel="stylesheet" href="weingut-design.css?v=1"><link rel="stylesheet" href="keller.css?v=2"></head>
 <body>
 <section id="most-login" class="wrap">
   <header class="winery-header"><div class="winery-brand"><div class="winery-mark"><img src="logo-pau-vorlage.svg" alt="Pau · vorläufiges Logo"><span>Pau</span></div><div class="winery-title"><h1>Weingut Pau &amp; Maya BIO</h1><p>Kellerrechner</p></div><button type="button" class="winery-mark maya-home" aria-label="Zur Berechnung"><img src="logo-maya-vorlage.svg" alt="Maya · vorläufiges Logo"><span>Maya</span></button></div></header>
@@ -224,7 +224,7 @@
     </section>
     <p id="saveMessage" role="status" hidden>&#9989; Einstellungen gespeichert</p>
   </section>
-  <section id="k-home" class="card k-wide"><h2>Kellerrechner</h2><div class="k-menu"><button data-k="most"><strong>Mostrechner</strong><span>Mostgewicht und Dosierungen</span></button><button data-k="sugar"><strong>Restzucker-Rechner</strong><span>Süßreserve und Weinzugabe</span></button><button data-k="blend"><strong>Weinverschnitt-Rechner</strong><span>Zielmenge und Analysewerte</span></button></div></section><div id="k-back" class="k-wide" hidden><button data-k="home">← Übersicht</button></div><section id="k-mix" class="card k-wide" hidden></section><section class="card most-entry" hidden>
+  <section id="k-home" class="card k-wide"><h2>Kellerrechner</h2><div class="k-menu"><button data-k="most"><strong>Most- &amp; Dosierungs-Rechner</strong><span>Mostgewicht und Dosierungen</span></button><button data-k="sugar"><strong>Restzucker-Rechner</strong><span>Süßreserve und Weinzugabe</span></button><button data-k="blend"><strong>Weinverschnitt-Rechner</strong><span>Zielmenge und Analysewerte</span></button><button data-k="so2"><strong>Schwefel-Rechner</strong><span>Rechnerische SO₂-Zugabe</span></button><button data-k="acid"><strong>Säure-Rechner</strong><span>Säuerung und Entsäuerung</span></button><button data-k="bottle"><strong>Abfüll-Rechner</strong><span>Flaschen und Verpackung</span></button><button data-k="tank"><strong>Tankvolumen-Rechner</strong><span>Tankinhalt nach Füllhöhe</span></button></div></section><div id="k-back" class="k-wide" hidden><button data-k="home">← Übersicht</button></div><section id="k-extra" class="card k-wide" hidden></section><section id="k-mix" class="card k-wide" hidden></section><section class="card most-entry" hidden>
     <h2 style="margin-bottom:22px;font-size:22px;">&#127815; Eingabe</h2>
     <div class="field">
       <label for="liters">Menge</label>
@@ -553,5 +553,5 @@
   </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="./anmeldung.js?v=zentral1"></script>
-<script>(()=>{document.querySelectorAll('.maya-home').forEach(b=>b.onclick=()=>{const home=document.querySelector('#most-app .app-home-logo-v1');if(home)home.click();else window.scrollTo({top:0,behavior:'smooth'});});const menu=document.querySelector('.most-menu');menu.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>menu.open=false));document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});})();</script><script src="keller.js?v=1"></script></body>
+<script>(()=>{document.querySelectorAll('.maya-home').forEach(b=>b.onclick=()=>{const home=document.querySelector('#most-app .app-home-logo-v1');if(home)home.click();else window.scrollTo({top:0,behavior:'smooth'});});const menu=document.querySelector('.most-menu');menu.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>menu.open=false));document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});})();</script><script src="keller.js?v=2"></script></body>
 </html>
